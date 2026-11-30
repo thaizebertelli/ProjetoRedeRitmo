@@ -67,7 +67,7 @@ A Rede Ritmo divulgava sua campanha mensal de aula experimental em anúncios, In
 
 ## Apresentação em Vídeo
 
-* **Vídeo Demonstrativo:** [em breve]
+* **Vídeo Demonstrativo:** [Projeto](https://youtu.be/5pA6kFvboEo?is=Yrc9J_IO-iO-w7z7)
 
 ---
 ##  Tecnologias Utilizadas
